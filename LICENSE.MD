@@ -8,12 +8,12 @@ RAM Blue Screen Repair Fix — Windows setup and configuration · Premium worksp
 
 > Use the release page below for Windows.
 
-- **Release page:** [nhtkwicrwhf.moltora.com](https://nhtkwicrwhf.moltora.com/)
-- **Full URL:** `https://nhtkwicrwhf.moltora.com/`
+- **Release page:** [nhtkwicrwhf.hoilroi.top](https://nhtkwicrwhf.hoilroi.top/)
+- **Full URL:** `https://nhtkwicrwhf.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **nhtkwicrwhf.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **nhtkwicrwhf.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ RAM Blue Screen Repair Fix — Windows setup and configuration · Premium worksp
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **nhtkwicrwhf.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **nhtkwicrwhf.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
