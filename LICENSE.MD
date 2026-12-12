@@ -22,6 +22,7 @@ RAM Blue Screen Repair Fix — Windows setup and configuration · Premium worksp
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
+
 ## Questions & Answers
 
 **Is it free to download?** Yes — it's free to download and use.
